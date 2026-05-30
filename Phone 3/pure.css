@@ -1,0 +1,59 @@
+#menu > ul{
+    background: #000;
+}
+
+#menu ul{
+    display: flex;
+    float: left;
+    position: relative;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#menu ul a{
+    color: aliceblue;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 15px;
+    line-height: 32px;
+    padding: 0 15px;
+    display: inline-block;
+}
+
+#manu ul li{
+    float: left;
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+
+/* #gallery{
+    margin-left: 50%;
+} */
+
+#menu ul ul{
+    display: none;
+    position: absolute;
+    background-color: aquamarine;
+    top: 100%;
+    /* left: 20%; */
+}
+
+#manu ul ul:hover{
+    left: 0;
+}
+
+#menu ul ul li{
+    float: none;
+    width: 200px;
+}
+
+#menu ul ul ul{
+    top: 0;
+    left: 100%;
+}
+
+#menu ul li:hover > ul{
+    display: block;
+}

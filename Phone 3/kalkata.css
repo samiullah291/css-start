@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    color: #fff;
+    list-style: none;
+}
+
+#menu ul{
+    background: #000;
+    display: flex;
+    float: left;
+    position: relative;
+}
+
+#menu ul a{
+    font-weight: bolder;
+    line-height: 32px;
+    display: inline-block;
+    padding: 0 15px;
+}
+
+#menu ul li{
+    position: relative;
+    float: left;
+}
+
+#menu ul ul{
+    background-color: aqua;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+}
+
+#menu ul ul li{
+    width: 200px;
+    float: left;
+}
+
+#menu ul li:hover > ul{
+    display: block;
+}
+
+
+#menu ul ul ul{
+    left: 100%;
+    top: 0;
+}
